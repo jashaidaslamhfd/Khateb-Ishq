@@ -1,6 +1,347 @@
 {
   "predictions": [
     {
+      "topic": "motivational shayari urdu mein",
+      "score": 1.44,
+      "confidence": 0.48,
+      "source": "autosuggest",
+      "momentum": 1.8,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad background music 1 hour",
+      "score": 1.32,
+      "confidence": 0.44,
+      "source": "autosuggest",
+      "momentum": 1.8,
+      "seasonal": 1.0,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "no copyright music background",
+      "score": 1.32,
+      "confidence": 0.44,
+      "source": "autosuggest",
+      "momentum": 1.8,
+      "seasonal": 1.0,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "no copyright music christmas",
+      "score": 1.32,
+      "confidence": 0.44,
+      "source": "autosuggest",
+      "momentum": 1.8,
+      "seasonal": 1.0,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "poetry background music",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.5,
+      "seasonal": 1.0,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari background music",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari background music no copyright",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari background music arabic",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari background music hindi",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari background music trending",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari background music short",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "urdu poetry shayari",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari video",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari black screen",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari status",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari punjabi",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari hindi",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari compilation",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "2 line shayari sad poetry urdu poetry #shorts",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "2 line sad poetry",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.5,
+      "seasonal": 1.0,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ghalib shayari with explanation",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ghalib shayari in hindi",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ghalib shayari on sharab",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ghalib shayari in english",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ghalib shayari naseeruddin shah",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ghalib shayari collection",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ghalib shayari on life",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ishq shayari punjabi",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ishq shayari hindi",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ishq shayari status",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ishq shayari video",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
       "topic": "dard bhari shayari short video",
       "score": 1.2,
       "confidence": 0.4,
@@ -8,8 +349,8 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
     },
     {
       "topic": "dard bhari shayari status",
@@ -19,8 +360,8 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
     },
     {
       "topic": "dard bhari shayari likha hua",
@@ -30,8 +371,8 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
     },
     {
       "topic": "dard bhari shayari english",
@@ -41,8 +382,8 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
     },
     {
       "topic": "dard bhari shayari video",
@@ -52,8 +393,8 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
     },
     {
       "topic": "dard bhari shayari likhi hui",
@@ -63,492 +404,151 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
     },
     {
-      "topic": "literary Iqbal Day shayari",
+      "topic": "punjabi sad shayari status",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "punjabi sad shayari short video",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "status shayari video",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "status shayari dosti",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "patriotic Quaid Day shayari",
       "score": 1.2,
       "confidence": 0.4,
       "source": "cultural_event",
       "momentum": 1.0,
       "seasonal": 1.5,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
     },
     {
-      "topic": "sad shayari background music",
+      "topic": "sardi raat gham",
       "score": 1.16,
       "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari background music no copyright",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari background music arabic",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari background music hindi",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari background music trending",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari background music short",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "urdu poetry shayari",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari black screen",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari status",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari video",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari punjabi",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari hindi",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sad shayari compilation",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "2 line shayari sad poetry urdu poetry #shorts",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ghalib shayari with explanation",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ghalib shayari in hindi",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ghalib shayari on sharab",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ghalib shayari in english",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ghalib shayari naseeruddin shah",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ghalib shayari collection",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ghalib shayari on life",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ishq shayari punjabi",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ishq shayari hindi",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ishq shayari status",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "ishq shayari video",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "punjabi sad shayari status",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "punjabi sad shayari short video",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "status shayari video",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "status shayari dosti",
-      "score": 1.16,
-      "confidence": 0.387,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.2,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "dard bhari shayari",
-      "score": 1.12,
-      "confidence": 0.373,
-      "source": "autosuggest",
-      "momentum": 1.0,
-      "seasonal": 1.3,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "dard bhari shayari song",
-      "score": 1.12,
-      "confidence": 0.373,
-      "source": "autosuggest",
-      "momentum": 1.0,
-      "seasonal": 1.3,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "dard bhari shayari gana",
-      "score": 1.12,
-      "confidence": 0.373,
-      "source": "autosuggest",
-      "momentum": 1.0,
-      "seasonal": 1.3,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "sardi aur dard",
-      "score": 1.12,
-      "confidence": 0.373,
       "source": "seasonal",
       "momentum": 1.0,
-      "seasonal": 1.3,
+      "seasonal": 1.4,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "poetry background music no copyright",
-      "score": 1.08,
-      "confidence": 0.36,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "poetry background music instrumental",
-      "score": 1.08,
-      "confidence": 0.36,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "poetry background music sad",
-      "score": 1.08,
-      "confidence": 0.36,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "poetry background music tiktok",
-      "score": 1.08,
-      "confidence": 0.36,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "poetry background music guitar",
-      "score": 1.08,
-      "confidence": 0.36,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "poetry background music piano",
-      "score": 1.08,
-      "confidence": 0.36,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "poetry background music free copyright",
-      "score": 1.08,
-      "confidence": 0.36,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
-    },
-    {
-      "topic": "poetry background music emotional",
-      "score": 1.08,
-      "confidence": 0.36,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
     },
     {
       "topic": "sad shayari background music only",
-      "score": 1.08,
-      "confidence": 0.36,
+      "score": 1.12,
+      "confidence": 0.373,
       "source": "autosuggest",
       "momentum": 1.0,
-      "seasonal": 1.2,
+      "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
     },
     {
       "topic": "sad shayari background music song",
-      "score": 1.08,
-      "confidence": 0.36,
+      "score": 1.12,
+      "confidence": 0.373,
       "source": "autosuggest",
       "momentum": 1.0,
-      "seasonal": 1.2,
+      "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-11-30",
-      "month": 11
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari background music new",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari song",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ghalib shayari",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
+    },
+    {
+      "topic": "ghalib shayari song",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-02",
+      "month": 12
     }
   ],
   "autosuggest": {
@@ -565,7 +565,7 @@
         "poetry background music free copyright",
         "poetry background music emotional"
       ],
-      "fetched_at": "2026-11-30T17:40:09.632994+00:00"
+      "fetched_at": "2026-12-01T22:02:27.575207+00:00"
     },
     "sad shayari background music": {
       "suggestions": [
@@ -580,7 +580,7 @@
         "sad shayari background music short",
         "sad shayari background music new"
       ],
-      "fetched_at": "2026-11-30T17:40:09.687894+00:00"
+      "fetched_at": "2026-12-01T22:02:27.619124+00:00"
     },
     "background music for poetry": {
       "suggestions": [
@@ -595,7 +595,7 @@
         "background music for poetry hindi",
         "background music for poetry urdu"
       ],
-      "fetched_at": "2026-11-30T17:40:09.743180+00:00"
+      "fetched_at": "2026-12-01T22:02:27.663549+00:00"
     },
     "background music poetry": {
       "suggestions": [
@@ -605,12 +605,12 @@
         "background music poetry love",
         "background music poetry attitude",
         "background music poetry no copyright",
-        "instrumental music poetry",
+        "poetry background music",
         "bgm music poetry",
         "background music spoken poetry",
         "background music for poetry nepali"
       ],
-      "fetched_at": "2026-11-30T17:40:09.806892+00:00"
+      "fetched_at": "2026-12-01T22:02:27.719228+00:00"
     },
     "poetry bg music": {
       "suggestions": [
@@ -625,22 +625,22 @@
         "poem bg music",
         "poetry background music ringtone"
       ],
-      "fetched_at": "2026-11-30T17:40:09.873295+00:00"
+      "fetched_at": "2026-12-01T22:02:27.772177+00:00"
     },
     "sad background music": {
       "suggestions": [
         "sad background music",
         "sad background music",
-        "sad background music no copyright",
         "sad background music instrumental",
         "sad background music meme",
         "sad background music tiktok",
         "sad background music no lyrics",
         "sad background music for videos",
         "sad background music piano",
-        "sad background music violin"
+        "sad background music violin",
+        "sad background music 1 hour"
       ],
-      "fetched_at": "2026-11-30T17:40:09.927002+00:00"
+      "fetched_at": "2026-12-01T22:02:27.819267+00:00"
     },
     "copyright free background music": {
       "suggestions": [
@@ -651,26 +651,26 @@
         "copyright free background music hip hop",
         "copyright free background music lofi",
         "copyright free background music r\\u0026b",
-        "copyright free background music for gaming",
         "copyright free background music jazz",
+        "copyright free background music for gaming",
         "copyright free background music for vlogs"
       ],
-      "fetched_at": "2026-11-30T17:40:09.978376+00:00"
+      "fetched_at": "2026-12-01T22:02:27.865359+00:00"
     },
     "no copyright music": {
       "suggestions": [
         "no copyright music",
         "no copyright music",
+        "no copyright music background",
         "no copyright music vlog",
         "no copyright music instrumental",
+        "no copyright music chill",
         "no copyright music lofi",
         "no copyright music hip hop",
-        "no copyright music rap",
-        "no copyright music chill",
-        "no copyright music gaming",
-        "no copyright music r\\u0026b"
+        "no copyright music christmas",
+        "no copyright music rap"
       ],
-      "fetched_at": "2026-11-30T17:40:10.029589+00:00"
+      "fetched_at": "2026-12-01T22:02:27.908270+00:00"
     },
     "urdu poetry": {
       "suggestions": [
@@ -685,22 +685,22 @@
         "urdu poetry on father",
         "urdu poetry with english subtitles"
       ],
-      "fetched_at": "2026-11-30T17:40:10.085114+00:00"
+      "fetched_at": "2026-12-01T22:02:27.955522+00:00"
     },
     "sad shayari": {
       "suggestions": [
         "sad shayari",
         "sad shayari",
+        "sad shayari video",
         "sad shayari background music",
         "sad shayari black screen",
         "sad shayari status",
-        "sad shayari video",
-        "sad shayari song",
         "sad shayari punjabi",
+        "sad shayari song",
         "sad shayari hindi",
         "sad shayari compilation"
       ],
-      "fetched_at": "2026-11-30T17:40:10.136006+00:00"
+      "fetched_at": "2026-12-01T22:02:28.002123+00:00"
     },
     "heart touching poetry": {
       "suggestions": [
@@ -715,7 +715,7 @@
         "heart touching poetry in english",
         "heart touching poetry for teachers"
       ],
-      "fetched_at": "2026-11-30T17:40:10.187144+00:00"
+      "fetched_at": "2026-12-01T22:02:28.048526+00:00"
     },
     "2 line poetry urdu": {
       "suggestions": [
@@ -728,9 +728,9 @@
         "2 line shayari sad poetry urdu poetry #shorts",
         "mohabbat romantic urdu 2 line poetry",
         "2 line poetry",
-        "k"
+        "2 line sad poetry"
       ],
-      "fetched_at": "2026-11-30T17:40:10.274879+00:00"
+      "fetched_at": "2026-12-01T22:02:28.107613+00:00"
     },
     "ghalib shayari": {
       "suggestions": [
@@ -745,7 +745,7 @@
         "ghalib shayari collection",
         "ghalib shayari on life"
       ],
-      "fetched_at": "2026-11-30T17:40:10.323908+00:00"
+      "fetched_at": "2026-12-01T22:02:28.150715+00:00"
     },
     "ishq shayari": {
       "suggestions": [
@@ -760,7 +760,7 @@
         "ishq shayari uid",
         "ishq shayari video"
       ],
-      "fetched_at": "2026-11-30T17:40:10.378777+00:00"
+      "fetched_at": "2026-12-01T22:02:28.196099+00:00"
     },
     "dard bhari shayari": {
       "suggestions": [
@@ -775,7 +775,7 @@
         "dard bhari shayari gana",
         "dard bhari shayari likhi hui"
       ],
-      "fetched_at": "2026-11-30T17:40:10.434013+00:00"
+      "fetched_at": "2026-12-01T22:02:28.241285+00:00"
     },
     "rain poetry": {
       "suggestions": [
@@ -790,7 +790,7 @@
         "rain spoken poetry",
         "rain weather poetry"
       ],
-      "fetched_at": "2026-11-30T17:40:10.493747+00:00"
+      "fetched_at": "2026-12-01T22:02:28.299405+00:00"
     },
     "night poetry urdu": {
       "suggestions": [
@@ -801,7 +801,7 @@
         "night poetry",
         "k"
       ],
-      "fetched_at": "2026-11-30T17:40:10.581661+00:00"
+      "fetched_at": "2026-12-01T22:02:28.365125+00:00"
     },
     "motivational poetry urdu": {
       "suggestions": [
@@ -809,29 +809,29 @@
         "motivational poetry urdu",
         "motivational urdu poetry for students",
         "motivational shayari urdu",
+        "motivational shayari urdu mein",
         "motivational poetry in urdu for success",
         "motivational poetry in urdu by allama iqbal",
         "motivational poetry in urdu status",
         "inspirational urdu poetry",
-        "motivational poem in urdu",
-        "best motivational urdu poetry"
+        "motivational poem in urdu"
       ],
-      "fetched_at": "2026-11-30T17:40:10.666591+00:00"
+      "fetched_at": "2026-12-01T22:02:28.419111+00:00"
     },
     "sufi kalam": {
       "suggestions": [
         "sufi kalam",
         "sufi kalam",
         "sufi kalam qawwali",
-        "sufi kalam bulleh shah",
         "sufi kalam song",
+        "sufi kalam bulleh shah",
         "sufi kalam abida parveen",
         "sufi kalam punjabi",
         "sufi kalam coke studio",
         "sufi kalam nusrat fateh ali khan",
         "sufi kalam urdu"
       ],
-      "fetched_at": "2026-11-30T17:40:10.722312+00:00"
+      "fetched_at": "2026-12-01T22:02:28.465557+00:00"
     },
     "punjabi sad poetry": {
       "suggestions": [
@@ -846,7 +846,7 @@
         "punjabi sad shayari status",
         "punjabi sad shayari short video"
       ],
-      "fetched_at": "2026-11-30T17:40:10.784001+00:00"
+      "fetched_at": "2026-12-01T22:02:28.520230+00:00"
     },
     "status shayari": {
       "suggestions": [
@@ -861,7 +861,7 @@
         "status shayari love",
         "status shayari song"
       ],
-      "fetched_at": "2026-11-30T17:40:10.855439+00:00"
+      "fetched_at": "2026-12-01T22:02:28.563877+00:00"
     },
     "breakup poetry": {
       "suggestions": [
@@ -876,7 +876,7 @@
         "breakup poetry in urdu",
         "breakup poetry status"
       ],
-      "fetched_at": "2026-11-30T17:40:10.905138+00:00"
+      "fetched_at": "2026-12-01T22:02:28.605740+00:00"
     },
     "one sided love poetry": {
       "suggestions": [
@@ -891,8 +891,8 @@
         "one sided love poetry john elia",
         "one sided love poetry by nayab midha"
       ],
-      "fetched_at": "2026-11-30T17:40:10.957710+00:00"
+      "fetched_at": "2026-12-01T22:02:28.649760+00:00"
     }
   },
-  "last_updated": "2026-11-30T17:40:10.959241+00:00"
+  "last_updated": "2026-12-01T22:02:28.652147+00:00"
 }
