@@ -1,25 +1,25 @@
 {
   "predictions": [
     {
-      "topic": "background music for poetry nepali",
+      "topic": "urdu poetry on father",
       "score": 1.32,
       "confidence": 0.44,
       "source": "autosuggest",
       "momentum": 1.8,
       "seasonal": 1.0,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
-      "topic": "urdu poetry on life",
+      "topic": "sufi kalam punjabi",
       "score": 1.32,
       "confidence": 0.44,
       "source": "autosuggest",
       "momentum": 1.8,
       "seasonal": 1.0,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -30,7 +30,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -41,7 +41,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -52,7 +52,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -63,7 +63,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -74,7 +74,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -85,7 +85,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -96,18 +96,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
-      "month": 12
-    },
-    {
-      "topic": "instrumental music poetry",
-      "score": 1.2,
-      "confidence": 0.4,
-      "source": "autosuggest",
-      "momentum": 1.5,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -118,29 +107,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
-      "month": 12
-    },
-    {
-      "topic": "sad shayari black screen",
-      "score": 1.2,
-      "confidence": 0.4,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.3,
-      "performance": 1.0,
-      "predicted_for": "2026-12-15",
-      "month": 12
-    },
-    {
-      "topic": "sad shayari status",
-      "score": 1.2,
-      "confidence": 0.4,
-      "source": "autosuggest",
-      "momentum": 1.2,
-      "seasonal": 1.3,
-      "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -151,18 +118,29 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
-      "topic": "sad shayari punjabi",
+      "topic": "sad shayari black screen",
       "score": 1.2,
       "confidence": 0.4,
       "source": "autosuggest",
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari status",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -173,7 +151,18 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
+      "month": 12
+    },
+    {
+      "topic": "sad shayari punjabi",
+      "score": 1.2,
+      "confidence": 0.4,
+      "source": "autosuggest",
+      "momentum": 1.2,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -184,7 +173,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -195,7 +184,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -206,7 +195,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -217,7 +206,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -228,7 +217,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -239,7 +228,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -250,7 +239,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -261,7 +250,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -272,7 +261,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -283,7 +272,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -294,7 +283,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -305,7 +294,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -316,7 +305,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -327,7 +316,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -338,7 +327,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -349,7 +338,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -360,7 +349,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -371,7 +360,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -382,7 +371,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -393,18 +382,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
-      "month": 12
-    },
-    {
-      "topic": "sufi kalam urdu",
-      "score": 1.2,
-      "confidence": 0.4,
-      "source": "autosuggest",
-      "momentum": 1.5,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -415,7 +393,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -426,7 +404,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -437,7 +415,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -448,7 +426,7 @@
       "momentum": 1.2,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -459,7 +437,7 @@
       "momentum": 1.0,
       "seasonal": 1.5,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -470,7 +448,7 @@
       "momentum": 1.0,
       "seasonal": 1.4,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -481,7 +459,7 @@
       "momentum": 1.0,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -492,7 +470,7 @@
       "momentum": 1.0,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -503,7 +481,7 @@
       "momentum": 1.0,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -514,7 +492,7 @@
       "momentum": 1.0,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -525,7 +503,7 @@
       "momentum": 1.0,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -536,7 +514,7 @@
       "momentum": 1.0,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
       "month": 12
     },
     {
@@ -547,7 +525,29 @@
       "momentum": 1.0,
       "seasonal": 1.3,
       "performance": 1.0,
-      "predicted_for": "2026-12-15",
+      "predicted_for": "2026-12-16",
+      "month": 12
+    },
+    {
+      "topic": "ishq shayari urdu",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-16",
+      "month": 12
+    },
+    {
+      "topic": "ishq shayari song",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-16",
       "month": 12
     }
   ],
@@ -565,7 +565,7 @@
         "poetry background music hindi",
         "poetry background music urdu"
       ],
-      "fetched_at": "2026-12-14T23:46:43.663812+00:00"
+      "fetched_at": "2026-12-15T23:55:57.618545+00:00"
     },
     "sad shayari background music": {
       "suggestions": [
@@ -580,7 +580,7 @@
         "sad shayari background music only",
         "sad shayari background music song"
       ],
-      "fetched_at": "2026-12-14T23:46:43.703268+00:00"
+      "fetched_at": "2026-12-15T23:55:57.670049+00:00"
     },
     "background music for poetry": {
       "suggestions": [
@@ -595,7 +595,7 @@
         "background music for poetry nepali",
         "background music for poetry urdu"
       ],
-      "fetched_at": "2026-12-14T23:46:43.742438+00:00"
+      "fetched_at": "2026-12-15T23:55:57.714534+00:00"
     },
     "background music poetry": {
       "suggestions": [
@@ -610,7 +610,7 @@
         "background music spoken poetry",
         "background music for poetry nepali"
       ],
-      "fetched_at": "2026-12-14T23:46:43.796988+00:00"
+      "fetched_at": "2026-12-15T23:55:57.766895+00:00"
     },
     "poetry bg music": {
       "suggestions": [
@@ -625,7 +625,7 @@
         "poetry background music guitar",
         "poetry background music ringtone"
       ],
-      "fetched_at": "2026-12-14T23:46:43.843654+00:00"
+      "fetched_at": "2026-12-15T23:55:57.823016+00:00"
     },
     "sad background music": {
       "suggestions": [
@@ -634,13 +634,13 @@
         "sad background music no copyright",
         "sad background music instrumental",
         "sad background music meme",
-        "sad background music no lyrics",
         "sad background music tiktok",
         "sad background music for videos",
+        "sad background music no lyrics",
         "sad background music violin",
         "sad background music piano"
       ],
-      "fetched_at": "2026-12-14T23:46:43.888262+00:00"
+      "fetched_at": "2026-12-15T23:55:57.866329+00:00"
     },
     "copyright free background music": {
       "suggestions": [
@@ -650,12 +650,12 @@
         "copyright free background music upbeat",
         "copyright free background music hip hop",
         "copyright free background music lofi",
-        "copyright free background music r\\u0026b",
         "copyright free background music for gaming",
+        "copyright free background music r\\u0026b",
         "copyright free background music jazz",
         "copyright free background music for vlogs"
       ],
-      "fetched_at": "2026-12-14T23:46:43.930625+00:00"
+      "fetched_at": "2026-12-15T23:55:57.927805+00:00"
     },
     "no copyright music": {
       "suggestions": [
@@ -663,14 +663,14 @@
         "no copyright music",
         "no copyright music background",
         "no copyright music vlog",
-        "no copyright music christmas",
         "no copyright music instrumental",
+        "no copyright music christmas",
         "no copyright music lofi",
         "no copyright music hip hop",
         "no copyright music chill",
         "no copyright music rap"
       ],
-      "fetched_at": "2026-12-14T23:46:43.973779+00:00"
+      "fetched_at": "2026-12-15T23:55:57.978956+00:00"
     },
     "urdu poetry": {
       "suggestions": [
@@ -678,29 +678,29 @@
         "urdu poetry",
         "urdu poetry shayari",
         "urdu poetry background music",
-        "urdu poetry with music",
         "urdu poetry english translation",
+        "urdu poetry with music",
         "urdu poetry status",
-        "urdu poetry love",
+        "urdu poetry on father",
         "urdu poetry with english subtitles",
-        "urdu poetry on life"
+        "urdu poetry love"
       ],
-      "fetched_at": "2026-12-14T23:46:44.013874+00:00"
+      "fetched_at": "2026-12-15T23:55:58.025227+00:00"
     },
     "sad shayari": {
       "suggestions": [
         "sad shayari",
         "sad shayari",
-        "sad shayari black screen",
-        "sad shayari background music",
-        "sad shayari song",
-        "sad shayari status",
         "sad shayari hindi",
-        "sad shayari punjabi",
+        "sad shayari background music",
+        "sad shayari black screen",
+        "sad shayari status",
         "sad shayari video",
+        "sad shayari punjabi",
+        "sad shayari song",
         "sad shayari compilation"
       ],
-      "fetched_at": "2026-12-14T23:46:44.056471+00:00"
+      "fetched_at": "2026-12-15T23:55:58.074022+00:00"
     },
     "heart touching poetry": {
       "suggestions": [
@@ -715,7 +715,7 @@
         "heart touching poetry in english",
         "heart touching poetry for teachers"
       ],
-      "fetched_at": "2026-12-14T23:46:44.100958+00:00"
+      "fetched_at": "2026-12-15T23:55:58.122167+00:00"
     },
     "2 line poetry urdu": {
       "suggestions": [
@@ -730,7 +730,7 @@
         "mohabbat romantic urdu 2 line poetry",
         "2 line poetry"
       ],
-      "fetched_at": "2026-12-14T23:46:44.156732+00:00"
+      "fetched_at": "2026-12-15T23:55:58.211596+00:00"
     },
     "ghalib shayari": {
       "suggestions": [
@@ -745,7 +745,7 @@
         "ghalib shayari with meaning",
         "ghalib shayari explained"
       ],
-      "fetched_at": "2026-12-14T23:46:44.199532+00:00"
+      "fetched_at": "2026-12-15T23:55:58.255189+00:00"
     },
     "ishq shayari": {
       "suggestions": [
@@ -760,7 +760,7 @@
         "ishq shayari boss",
         "ishq shayari video"
       ],
-      "fetched_at": "2026-12-14T23:46:44.241967+00:00"
+      "fetched_at": "2026-12-15T23:55:58.303840+00:00"
     },
     "dard bhari shayari": {
       "suggestions": [
@@ -775,7 +775,7 @@
         "dard bhari shayari likhi hui",
         "dard bhari shayari ghazal"
       ],
-      "fetched_at": "2026-12-14T23:46:44.286436+00:00"
+      "fetched_at": "2026-12-15T23:55:58.350302+00:00"
     },
     "rain poetry": {
       "suggestions": [
@@ -790,7 +790,7 @@
         "rain spoken poetry",
         "rain weather poetry"
       ],
-      "fetched_at": "2026-12-14T23:46:44.332639+00:00"
+      "fetched_at": "2026-12-15T23:55:58.402911+00:00"
     },
     "night poetry urdu": {
       "suggestions": [
@@ -801,7 +801,7 @@
         "night poetry",
         "k"
       ],
-      "fetched_at": "2026-12-14T23:46:44.399500+00:00"
+      "fetched_at": "2026-12-15T23:55:58.478172+00:00"
     },
     "motivational poetry urdu": {
       "suggestions": [
@@ -816,7 +816,7 @@
         "motivational urdu shayari for students",
         "motivational poem in urdu"
       ],
-      "fetched_at": "2026-12-14T23:46:44.456455+00:00"
+      "fetched_at": "2026-12-15T23:55:58.534210+00:00"
     },
     "sufi kalam": {
       "suggestions": [
@@ -826,12 +826,12 @@
         "sufi kalam bulleh shah",
         "sufi kalam song",
         "sufi kalam abida parveen",
+        "sufi kalam punjabi",
         "sufi kalam coke studio",
-        "sufi kalam nusrat fateh ali khan",
-        "sufi kalam urdu",
-        "sufi kalam without music"
+        "sufi kalam without music",
+        "sufi kalam nusrat fateh ali khan"
       ],
-      "fetched_at": "2026-12-14T23:46:44.507300+00:00"
+      "fetched_at": "2026-12-15T23:55:58.582934+00:00"
     },
     "punjabi sad poetry": {
       "suggestions": [
@@ -846,7 +846,7 @@
         "punjabi sad shayari status",
         "punjabi sad shayari lyrics status black background"
       ],
-      "fetched_at": "2026-12-14T23:46:44.557747+00:00"
+      "fetched_at": "2026-12-15T23:55:58.639321+00:00"
     },
     "status shayari": {
       "suggestions": [
@@ -861,7 +861,7 @@
         "status shayari love",
         "status shayari song"
       ],
-      "fetched_at": "2026-12-14T23:46:44.601434+00:00"
+      "fetched_at": "2026-12-15T23:55:58.684731+00:00"
     },
     "breakup poetry": {
       "suggestions": [
@@ -876,7 +876,7 @@
         "breakup poetry in urdu",
         "breakup poetry status"
       ],
-      "fetched_at": "2026-12-14T23:46:44.640008+00:00"
+      "fetched_at": "2026-12-15T23:55:58.730464+00:00"
     },
     "one sided love poetry": {
       "suggestions": [
@@ -891,8 +891,8 @@
         "one sided love poetry john elia",
         "one sided love poetry by abhash jha"
       ],
-      "fetched_at": "2026-12-14T23:46:44.679709+00:00"
+      "fetched_at": "2026-12-15T23:55:58.773100+00:00"
     }
   },
-  "last_updated": "2026-12-14T23:46:44.681933+00:00"
+  "last_updated": "2026-12-15T23:55:58.774473+00:00"
 }
