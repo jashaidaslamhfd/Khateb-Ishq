@@ -1,51 +1,7 @@
 {
   "predictions": [
     {
-      "topic": "poetry background music attitude",
-      "score": 1.32,
-      "confidence": 0.44,
-      "source": "autosuggest",
-      "momentum": 1.8,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-12-21",
-      "month": 12
-    },
-    {
-      "topic": "sad background music no copyright",
-      "score": 1.32,
-      "confidence": 0.44,
-      "source": "autosuggest",
-      "momentum": 1.8,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-12-21",
-      "month": 12
-    },
-    {
-      "topic": "copyright free background music for vlogs",
-      "score": 1.32,
-      "confidence": 0.44,
-      "source": "autosuggest",
-      "momentum": 1.8,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-12-21",
-      "month": 12
-    },
-    {
-      "topic": "no copyright music chill",
-      "score": 1.32,
-      "confidence": 0.44,
-      "source": "autosuggest",
-      "momentum": 1.8,
-      "seasonal": 1.0,
-      "performance": 1.0,
-      "predicted_for": "2026-12-21",
-      "month": 12
-    },
-    {
-      "topic": "bengali rain poetry status",
+      "topic": "sad background music copyright free",
       "score": 1.32,
       "confidence": 0.44,
       "source": "autosuggest",
@@ -221,7 +177,7 @@
       "month": 12
     },
     {
-      "topic": "2 line sad poetry",
+      "topic": "k",
       "score": 1.2,
       "confidence": 0.4,
       "source": "autosuggest",
@@ -549,6 +505,50 @@
       "performance": 1.0,
       "predicted_for": "2026-12-21",
       "month": 12
+    },
+    {
+      "topic": "ghalib shayari song",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-21",
+      "month": 12
+    },
+    {
+      "topic": "ishq shayari",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-21",
+      "month": 12
+    },
+    {
+      "topic": "ishq shayari urdu",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-21",
+      "month": 12
+    },
+    {
+      "topic": "ishq shayari song",
+      "score": 1.12,
+      "confidence": 0.373,
+      "source": "autosuggest",
+      "momentum": 1.0,
+      "seasonal": 1.3,
+      "performance": 1.0,
+      "predicted_for": "2026-12-21",
+      "month": 12
     }
   ],
   "autosuggest": {
@@ -565,7 +565,7 @@
         "poetry background music hindi",
         "poetry background music urdu"
       ],
-      "fetched_at": "2026-12-21T11:20:01.347500+00:00"
+      "fetched_at": "2026-12-21T13:44:08.409844+00:00"
     },
     "sad shayari background music": {
       "suggestions": [
@@ -580,7 +580,7 @@
         "sad shayari background music only",
         "sad shayari background music song"
       ],
-      "fetched_at": "2026-12-21T11:20:01.386326+00:00"
+      "fetched_at": "2026-12-21T13:44:08.471157+00:00"
     },
     "background music for poetry": {
       "suggestions": [
@@ -595,7 +595,7 @@
         "background music for poetry nepali",
         "background music for poetry urdu"
       ],
-      "fetched_at": "2026-12-21T11:20:01.429191+00:00"
+      "fetched_at": "2026-12-21T13:44:08.525635+00:00"
     },
     "background music poetry": {
       "suggestions": [
@@ -610,7 +610,7 @@
         "background music spoken poetry",
         "background music for poetry nepali"
       ],
-      "fetched_at": "2026-12-21T11:20:01.478716+00:00"
+      "fetched_at": "2026-12-21T13:44:08.597328+00:00"
     },
     "poetry bg music": {
       "suggestions": [
@@ -625,22 +625,22 @@
         "poetry background music ringtone",
         "poetry background music attitude"
       ],
-      "fetched_at": "2026-12-21T11:20:01.532330+00:00"
+      "fetched_at": "2026-12-21T13:44:08.661361+00:00"
     },
     "sad background music": {
       "suggestions": [
         "sad background music",
         "sad background music",
-        "sad background music no copyright",
         "sad background music instrumental",
         "sad background music meme",
         "sad background music tiktok",
         "sad background music for videos",
         "sad background music no lyrics",
         "sad background music violin",
-        "sad background music piano"
+        "sad background music piano",
+        "sad background music copyright free"
       ],
-      "fetched_at": "2026-12-21T11:20:01.577181+00:00"
+      "fetched_at": "2026-12-21T13:44:08.716870+00:00"
     },
     "copyright free background music": {
       "suggestions": [
@@ -655,7 +655,7 @@
         "copyright free background music r\\u0026b",
         "copyright free background music for vlogs"
       ],
-      "fetched_at": "2026-12-21T11:20:01.620413+00:00"
+      "fetched_at": "2026-12-21T13:44:08.779097+00:00"
     },
     "no copyright music": {
       "suggestions": [
@@ -670,7 +670,7 @@
         "no copyright music rap",
         "no copyright music chill"
       ],
-      "fetched_at": "2026-12-21T11:20:01.665224+00:00"
+      "fetched_at": "2026-12-21T13:44:08.837977+00:00"
     },
     "urdu poetry": {
       "suggestions": [
@@ -685,7 +685,7 @@
         "urdu poetry with english subtitles",
         "urdu poetry on life"
       ],
-      "fetched_at": "2026-12-21T11:20:01.708802+00:00"
+      "fetched_at": "2026-12-21T13:44:08.897596+00:00"
     },
     "sad shayari": {
       "suggestions": [
@@ -700,7 +700,7 @@
         "sad shayari song",
         "sad shayari compilation"
       ],
-      "fetched_at": "2026-12-21T11:20:01.753742+00:00"
+      "fetched_at": "2026-12-21T13:44:08.961553+00:00"
     },
     "heart touching poetry": {
       "suggestions": [
@@ -715,7 +715,7 @@
         "heart touching poetry in english",
         "heart touching poetry for teachers"
       ],
-      "fetched_at": "2026-12-21T11:20:01.795726+00:00"
+      "fetched_at": "2026-12-21T13:44:09.014116+00:00"
     },
     "2 line poetry urdu": {
       "suggestions": [
@@ -728,9 +728,9 @@
         "2 line shayari sad poetry urdu poetry #shorts",
         "mohabbat romantic urdu 2 line poetry",
         "2 line poetry",
-        "2 line sad poetry"
+        "k"
       ],
-      "fetched_at": "2026-12-21T11:20:01.854960+00:00"
+      "fetched_at": "2026-12-21T13:44:09.103529+00:00"
     },
     "ghalib shayari": {
       "suggestions": [
@@ -745,7 +745,7 @@
         "ghalib shayari with meaning",
         "ghalib shayari explained"
       ],
-      "fetched_at": "2026-12-21T11:20:01.893847+00:00"
+      "fetched_at": "2026-12-21T13:44:09.163221+00:00"
     },
     "ishq shayari": {
       "suggestions": [
@@ -760,7 +760,7 @@
         "ishq shayari boss",
         "ishq shayari video"
       ],
-      "fetched_at": "2026-12-21T11:20:01.933948+00:00"
+      "fetched_at": "2026-12-21T13:44:09.216854+00:00"
     },
     "dard bhari shayari": {
       "suggestions": [
@@ -775,7 +775,7 @@
         "dard bhari shayari likhi hui",
         "dard bhari shayari ghazal"
       ],
-      "fetched_at": "2026-12-21T11:20:01.977474+00:00"
+      "fetched_at": "2026-12-21T13:44:09.271210+00:00"
     },
     "rain poetry": {
       "suggestions": [
@@ -790,7 +790,7 @@
         "rain spoken poetry",
         "bengali rain poetry status"
       ],
-      "fetched_at": "2026-12-21T11:20:02.028762+00:00"
+      "fetched_at": "2026-12-21T13:44:09.331249+00:00"
     },
     "night poetry urdu": {
       "suggestions": [
@@ -801,7 +801,7 @@
         "night poetry",
         "k"
       ],
-      "fetched_at": "2026-12-21T11:20:02.085449+00:00"
+      "fetched_at": "2026-12-21T13:44:09.422109+00:00"
     },
     "motivational poetry urdu": {
       "suggestions": [
@@ -816,14 +816,14 @@
         "motivational urdu shayari for students",
         "motivational poem in urdu"
       ],
-      "fetched_at": "2026-12-21T11:20:02.137246+00:00"
+      "fetched_at": "2026-12-21T13:44:09.484858+00:00"
     },
     "sufi kalam": {
       "suggestions": [
         "sufi kalam",
         "sufi kalam",
-        "sufi kalam bulleh shah",
         "sufi kalam qawwali",
+        "sufi kalam bulleh shah",
         "sufi kalam song",
         "sufi kalam abida parveen",
         "sufi kalam coke studio",
@@ -831,7 +831,7 @@
         "sufi kalam punjabi",
         "sufi kalam urdu"
       ],
-      "fetched_at": "2026-12-21T11:20:02.181899+00:00"
+      "fetched_at": "2026-12-21T13:44:09.540554+00:00"
     },
     "punjabi sad poetry": {
       "suggestions": [
@@ -846,7 +846,7 @@
         "punjabi sad shayari status",
         "punjabi sad shayari lyrics status black background"
       ],
-      "fetched_at": "2026-12-21T11:20:02.231505+00:00"
+      "fetched_at": "2026-12-21T13:44:09.603837+00:00"
     },
     "status shayari": {
       "suggestions": [
@@ -861,7 +861,7 @@
         "status shayari love",
         "status shayari song"
       ],
-      "fetched_at": "2026-12-21T11:20:02.277167+00:00"
+      "fetched_at": "2026-12-21T13:44:09.658094+00:00"
     },
     "breakup poetry": {
       "suggestions": [
@@ -876,7 +876,7 @@
         "breakup poetry in urdu",
         "breakup poetry status"
       ],
-      "fetched_at": "2026-12-21T11:20:02.320423+00:00"
+      "fetched_at": "2026-12-21T13:44:09.710957+00:00"
     },
     "one sided love poetry": {
       "suggestions": [
@@ -891,8 +891,8 @@
         "one sided love poetry john elia",
         "one sided love poetry by abhash jha"
       ],
-      "fetched_at": "2026-12-21T11:20:02.362196+00:00"
+      "fetched_at": "2026-12-21T13:44:09.771159+00:00"
     }
   },
-  "last_updated": "2026-12-21T11:20:02.363686+00:00"
+  "last_updated": "2026-12-21T13:44:09.772805+00:00"
 }
